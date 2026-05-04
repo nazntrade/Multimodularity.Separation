@@ -1,0 +1,55 @@
+# Gradle
+.gradle/
+build/
+*/build/
+
+# Local properties
+local.properties
+
+# Android Studio / IntelliJ local files
+*.iml
+.idea/workspace.xml
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/shelf/
+.idea/caches/
+.idea/deploymentTargetDropDown.xml
+.idea/render.experimental.xml
+.idea/deploymentTargetSelector.xml
+.idea/.gitignore
+.idea/AndroidProjectSystem.xml
+
+# Kotlin
+.kotlin/
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
+*.aar
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Signing / secrets
+*.jks
+*.keystore
+*.p12
+*.pem
+
+# Lint / reports
+lint-results*.html
+lint-results*.xml
+
+# ProGuard / R8 mapping
+mapping.txt
